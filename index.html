@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b2c">
+  <meta name="description" content="Basil & Beyond — unexpected flavour, fresh thinking and good company.">
+  <title>Basil & Beyond | A fresh take on dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A FRESH TAKE ON DINING <span>✳</span> BIG FLAVOUR, NO FUSS <span>✳</span> ALWAYS ROOM FOR MORE</div>
+  <header class="site-header" id="home">
+    <a class="brand" href="#home" aria-label="Basil and Beyond home">
+      <span class="brand-mark">B<span>+</span></span>
+      <span class="brand-name">Basil <i>&</i> Beyond<small>FRESH • FEARLESS • FLAVOURFUL</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#menu">Menu</a><a href="#specials">Specials</a>
+      <a href="#about">Our Story</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#menu">Explore Menu <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> NOT YOUR EVERYDAY TABLE</p>
+        <h1>Come for the<br><em>plot twist.</em></h1>
+        <p class="hero-intro">Unexpected pairings, familiar comforts and plates that bring people together. This is your invitation to eat a little differently.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#menu">Find your next favourite <span>↗</span></a>
+          <a class="text-link" href="#about">Meet the kitchen <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✳</span><span><b>A little bold. A lot delicious.</b><small>Season-led plates with personality.</small></span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1300&q=85" alt="Fresh colourful food served at a table">
+        <div class="image-stamp"><span>GOOD TASTE</span><b>✳</b><span>GOOD TIMES</span></div>
+        <div class="floating-note"><span>✦</span> Made for<br> curious eaters</div>
+      </div>
+      <div class="hero-bottom"><span>01 / A NEW KIND OF COMFORT</span><span>TAKE A LOOK AROUND ↓</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Our philosophy"><div>FRESH INGREDIENTS <b>✳</b> MADE WITH LOVE <b>✳</b> GOOD TASTE <b>✳</b> GOOD COMPANY <b>✳</b> FRESH INGREDIENTS <b>✳</b> MADE WITH LOVE <b>✳</b></div></section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE CROWD-PLEASERS</p><h2>A menu with <em>main-character energy.</em></h2></div>
+        <p>From laid-back lunches to let's-order-one-more plates, there's something here with your name on it.</p>
+      </div>
+      <div class="menu-tabs" role="group" aria-label="Filter menu">
+        <button class="tab active" data-filter="all">The whole spread</button>
+        <button class="tab" data-filter="mains">Mains</button>
+        <button class="tab" data-filter="pasta">Pasta</button>
+        <button class="tab" data-filter="dessert">Sweet things</button>
+      </div>
+      <div class="food-grid">
+        <article class="food-card" data-category="mains">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85" alt="Freshly baked farmhouse pizza"><span class="food-number">01</span></div>
+          <div class="food-info"><div><h3>The Garden Party Pizza</h3><p>Crisp veg, stretchy cheese and herbs doing their thing.</p></div><strong>₹379</strong></div>
+        </article>
+        <article class="food-card" data-category="pasta">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85" alt="Creamy pasta with herbs"><span class="food-number">02</span></div>
+          <div class="food-info"><div><h3>Creamy Herb Pasta</h3><p>Silky sauce, fresh herbs and a parmesan snowfall.</p></div><strong>₹329</strong></div>
+        </article>
+        <article class="food-card" data-category="dessert">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85" alt="Rich chocolate brownie"><span class="food-number">03</span></div>
+          <div class="food-info"><div><h3>Midnight Brownie</h3><p>A fudgy middle, a crackly top and zero regrets.</p></div><strong>₹159</strong></div>
+        </article>
+      </div>
+      <p class="menu-footnote">Menu and prices are sample content for this demo. Swap in your restaurant's actual dishes before publishing.</p>
+    </section>
+
+    <section class="specials" id="specials">
+      <div class="special-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Fresh seasonal salad with colourful ingredients"></div>
+      <div class="special-copy"><p class="eyebrow">FRESH OFF THE PASS</p><h2>Seasonal mood.<br><em>Unforgettable food.</em></h2><p>Our kitchen follows the good stuff: ingredients at their best, flavour combinations worth talking about and specials that keep things interesting.</p><a class="button button-light" href="#contact">What's cooking today? <span>↗</span></a><span class="special-aside">FRESH PICKS • BOLD PLATES • GOOD VIBES</span></div>
+    </section>
+
+    <section class="section story-section" id="about">
+      <div class="story-copy"><p class="eyebrow">A PLACE TO MAKE YOURSELF AT HOME</p><h2>Less ordinary.<br>More <em>together.</em></h2><p>Basil & Beyond is for the long lunches, spontaneous dinners and the friends who say they're not hungry but steal your fries. We make food that starts conversations and gives you a reason to stay a little longer.</p><p>Our point of view is simple: respect the ingredient, play with flavour and never take a good meal too seriously. Pull up a chair — there's room for you.</p><a class="text-link" href="#contact">Get to know us <span>↗</span></a></div>
+      <div class="story-photos"><img class="story-main" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Thoughtfully plated restaurant meal"><img class="story-small" src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=700&q=85" alt="Friends sharing a meal"></div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading"><div><p class="eyebrow">THE SCENE, THE PLATES, THE PEOPLE</p><h2>A FEAST FOR <em>THE EYES.</em></h2></div><p>A peek at the kind of good time waiting around the table.</p></div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Warm restaurant dining room">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="Food fresh from the grill">
+        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=85" alt="Fresh ingredients and vegetables">
+        <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=900&q=85" alt="A delicious meal ready to share">
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">LET'S MAKE A PLAN</p><h2>Got a question?<br><em>We're listening.</em></h2><p>Planning a get-together, curious about the menu or just want to say hi? Drop us a message.</p></div>
+      <form class="contact-form">
+        <label for="name">Your name</label><input id="name" name="name" placeholder="Your name" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="message">Your message</label><textarea id="message" name="message" rows="3" placeholder="Write your message here..." required></textarea>
+        <button class="button button-light" type="submit">Send it our way <span>↗</span></button>
+        <p class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">B<span>+</span></span><span class="brand-name">Basil <i>&</i> Beyond<small>FRESH • FEARLESS • FLAVOURFUL</small></span></a>
+    <p>A little different. A lot to savour.</p>
+    <div class="footer-links"><a href="#menu">Menu</a><a href="#about">Our Story</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+    <small>© 2026 Basil & Beyond. Eat well. Stay curious.</small>
+  </footer>
+</body>
+</html>
